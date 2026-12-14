@@ -1,7 +1,5 @@
 ---
 title: "Episode 14: Communication, fax and TV"
-parent: Podcast
-nav_order: 14
 ---
 
 # Ham Radio Study Hour, Episode 14: Communication principles, fax and TV (General Grade)

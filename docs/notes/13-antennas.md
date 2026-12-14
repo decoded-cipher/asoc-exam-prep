@@ -1,7 +1,5 @@
 ---
 title: "13. Antennas"
-parent: Study notes
-nav_order: 13
 ---
 
 # Module 13: Antennas

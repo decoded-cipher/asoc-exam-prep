@@ -1,6 +1,5 @@
 ---
 title: Exam study guide
-nav_order: 3
 ---
 
 # ASOC Exam Study Guide

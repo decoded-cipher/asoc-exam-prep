@@ -1,7 +1,5 @@
 ---
 title: "Episode 1: Electricity basics"
-parent: Podcast
-nav_order: 1
 ---
 
 # Ham Radio Study Hour, Episode 1: Electricity basics

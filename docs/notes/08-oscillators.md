@@ -1,7 +1,5 @@
 ---
 title: "8. Oscillators"
-parent: Study notes
-nav_order: 8
 ---
 
 # Module 8: Oscillators

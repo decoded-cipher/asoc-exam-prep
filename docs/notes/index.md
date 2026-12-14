@@ -1,7 +1,5 @@
 ---
 title: Study notes
-nav_order: 2
-has_children: true
 ---
 
 # Study notes

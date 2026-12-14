@@ -1,7 +1,5 @@
 ---
 title: "3. Transformers"
-parent: Study notes
-nav_order: 3
 ---
 
 # Module 3: Transformers

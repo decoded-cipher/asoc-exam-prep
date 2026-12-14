@@ -1,7 +1,5 @@
 ---
 title: "Episode 18: Bands, emissions, log book and time"
-parent: Podcast
-nav_order: 18
 ---
 
 # Ham Radio Study Hour, Episode 18: Bands, emissions, log book and time

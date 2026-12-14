@@ -1,7 +1,5 @@
 ---
 title: "Episode 9: Modulation and demodulation"
-parent: Podcast
-nav_order: 9
 ---
 
 # Ham Radio Study Hour, Episode 9: Modulation and demodulation

@@ -1,7 +1,5 @@
 ---
 title: "Episode 8: Oscillators"
-parent: Podcast
-nav_order: 8
 ---
 
 # Ham Radio Study Hour, Episode 8: Oscillators

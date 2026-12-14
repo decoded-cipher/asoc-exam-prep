@@ -1,7 +1,5 @@
 ---
 title: "Episode 17: Operating, Q codes and signals"
-parent: Podcast
-nav_order: 17
 ---
 
 # Ham Radio Study Hour, Episode 17: Operating, Q codes and signals

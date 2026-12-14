@@ -1,7 +1,5 @@
 ---
 title: Podcast
-nav_order: 4
-has_children: true
 ---
 
 # Ham Radio Study Hour

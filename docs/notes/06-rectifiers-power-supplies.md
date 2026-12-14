@@ -1,7 +1,5 @@
 ---
 title: "6. Rectifiers and power supplies"
-parent: Study notes
-nav_order: 6
 ---
 
 # Module 6: Rectifiers and power supplies

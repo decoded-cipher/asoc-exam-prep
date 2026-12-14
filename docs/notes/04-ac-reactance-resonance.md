@@ -1,7 +1,5 @@
 ---
 title: "4. AC, reactance and resonance"
-parent: Study notes
-nav_order: 4
 ---
 
 # Module 4: AC, reactance and resonance

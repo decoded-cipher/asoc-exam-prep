@@ -1,7 +1,5 @@
 ---
 title: "Episode 10: Receivers"
-parent: Podcast
-nav_order: 10
 ---
 
 # Ham Radio Study Hour, Episode 10: Receivers

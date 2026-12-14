@@ -1,7 +1,5 @@
 ---
 title: "15. Satellite communication"
-parent: Study notes
-nav_order: 15
 ---
 
 # Module 15: Satellite communication (General Grade)

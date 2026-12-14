@@ -1,7 +1,5 @@
 ---
 title: "Episode 13: Antennas"
-parent: Podcast
-nav_order: 13
 ---
 
 # Ham Radio Study Hour, Episode 13: Antennas

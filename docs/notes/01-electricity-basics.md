@@ -1,7 +1,5 @@
 ---
 title: "1. Electricity basics"
-parent: Study notes
-nav_order: 1
 ---
 
 # Module 1: Electricity basics

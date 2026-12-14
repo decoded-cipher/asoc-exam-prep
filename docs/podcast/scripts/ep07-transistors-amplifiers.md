@@ -1,7 +1,5 @@
 ---
 title: "Episode 7: Transistors and amplifiers"
-parent: Podcast
-nav_order: 7
 ---
 
 # Ham Radio Study Hour, Episode 7: Transistors and amplifiers

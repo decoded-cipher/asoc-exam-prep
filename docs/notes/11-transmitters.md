@@ -1,7 +1,5 @@
 ---
 title: "11. Transmitters"
-parent: Study notes
-nav_order: 11
 ---
 
 # Module 11: Transmitters

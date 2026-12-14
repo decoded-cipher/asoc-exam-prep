@@ -1,7 +1,5 @@
 ---
 title: "19. Morse code"
-parent: Study notes
-nav_order: 19
 ---
 
 # Module 19: Morse code (General Grade)

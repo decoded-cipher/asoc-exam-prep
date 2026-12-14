@@ -1,7 +1,5 @@
 ---
 title: "Episode 3: Transformers"
-parent: Podcast
-nav_order: 3
 ---
 
 # Ham Radio Study Hour, Episode 3: Transformers

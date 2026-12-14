@@ -1,7 +1,5 @@
 ---
 title: "Episode 11: Transmitters"
-parent: Podcast
-nav_order: 11
 ---
 
 # Ham Radio Study Hour, Episode 11: Transmitters

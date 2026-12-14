@@ -1,7 +1,5 @@
 ---
 title: "12. Radio wave propagation"
-parent: Study notes
-nav_order: 12
 ---
 
 # Module 12: Radio wave propagation

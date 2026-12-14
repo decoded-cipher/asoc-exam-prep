@@ -1,7 +1,5 @@
 ---
 title: "5. Semiconductors and diodes"
-parent: Study notes
-nav_order: 5
 ---
 
 # Module 5: Semiconductors and diodes

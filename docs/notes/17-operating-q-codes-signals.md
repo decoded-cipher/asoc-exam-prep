@@ -1,7 +1,5 @@
 ---
 title: "17. Operating procedure, Q codes and signals"
-parent: Study notes
-nav_order: 17
 ---
 
 # Module 17: Operating procedure, Q codes and signals (Section B)

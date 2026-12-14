@@ -1,7 +1,5 @@
 ---
 title: "9. Modulation and demodulation"
-parent: Study notes
-nav_order: 9
 ---
 
 # Module 9: Modulation and demodulation

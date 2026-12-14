@@ -1,7 +1,5 @@
 ---
 title: "14. Communication principles, fax and TV"
-parent: Study notes
-nav_order: 14
 ---
 
 # Module 14: Communication principles, fax and TV (General Grade)

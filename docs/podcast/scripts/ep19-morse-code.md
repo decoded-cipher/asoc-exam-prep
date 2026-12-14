@@ -1,7 +1,5 @@
 ---
 title: "Episode 19: Morse code"
-parent: Podcast
-nav_order: 19
 ---
 
 # Ham Radio Study Hour, Episode 19: Morse code (General Grade)

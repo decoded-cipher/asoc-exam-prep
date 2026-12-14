@@ -1,7 +1,5 @@
 ---
 title: "Episode 6: Rectifiers and power supplies"
-parent: Podcast
-nav_order: 6
 ---
 
 # Ham Radio Study Hour, Episode 6: Rectifiers and power supplies

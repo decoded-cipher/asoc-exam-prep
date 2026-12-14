@@ -1,7 +1,5 @@
 ---
 title: "2. Capacitors, magnetism and inductors"
-parent: Study notes
-nav_order: 2
 ---
 
 # Module 2: Capacitors, magnetism and inductors

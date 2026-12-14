@@ -1,7 +1,5 @@
 ---
 title: "16. Licensing rules"
-parent: Study notes
-nav_order: 16
 ---
 
 # Module 16: Licensing rules (Section B)

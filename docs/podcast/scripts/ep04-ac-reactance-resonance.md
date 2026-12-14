@@ -1,7 +1,5 @@
 ---
 title: "Episode 4: AC, reactance and resonance"
-parent: Podcast
-nav_order: 4
 ---
 
 # Ham Radio Study Hour, Episode 4: AC, reactance and resonance

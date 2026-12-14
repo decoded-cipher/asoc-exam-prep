@@ -1,7 +1,5 @@
 ---
 title: "10. Receivers"
-parent: Study notes
-nav_order: 10
 ---
 
 # Module 10: Receivers

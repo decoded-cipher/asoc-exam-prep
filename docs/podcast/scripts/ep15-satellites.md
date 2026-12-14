@@ -1,7 +1,5 @@
 ---
 title: "Episode 15: Satellites and space communication"
-parent: Podcast
-nav_order: 15
 ---
 
 # Ham Radio Study Hour, Episode 15: Satellites and space communication (General Grade)

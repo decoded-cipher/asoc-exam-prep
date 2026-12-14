@@ -1,7 +1,5 @@
 ---
 title: "Episode 5: Semiconductors and diodes"
-parent: Podcast
-nav_order: 5
 ---
 
 # Ham Radio Study Hour, Episode 5: Semiconductors and diodes

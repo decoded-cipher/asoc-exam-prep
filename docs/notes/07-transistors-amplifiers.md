@@ -1,7 +1,5 @@
 ---
 title: "7. Transistors and amplifiers"
-parent: Study notes
-nav_order: 7
 ---
 
 # Module 7: Transistors and amplifiers

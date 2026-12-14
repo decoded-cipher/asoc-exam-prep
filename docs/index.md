@@ -1,9 +1,3 @@
----
-title: Home
-nav_order: 1
-permalink: /
----
-
 # ASOC Exam Prep
 
 My notes from studying for India's amateur (ham) radio licence exam, the **Amateur Station Operator's Certificate (ASOC)** run by the WPC Wing of the Department of Telecommunications. I'm preparing for the **General Grade**, so they cover all of the Restricted Grade material as well. I've kept them public in case they help someone else on the same path.

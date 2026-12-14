@@ -1,7 +1,5 @@
 ---
 title: "Episode 16: Licensing rules"
-parent: Podcast
-nav_order: 16
 ---
 
 # Ham Radio Study Hour, Episode 16: Licensing rules

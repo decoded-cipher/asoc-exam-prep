@@ -1,7 +1,5 @@
 ---
 title: "18. Bands, emissions, logbook and time"
-parent: Study notes
-nav_order: 18
 ---
 
 # Module 18: Bands, emissions, logbook and time (Section B)

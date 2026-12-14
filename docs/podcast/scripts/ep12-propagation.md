@@ -1,7 +1,5 @@
 ---
 title: "Episode 12: Propagation"
-parent: Podcast
-nav_order: 12
 ---
 
 # Ham Radio Study Hour, Episode 12: Propagation

@@ -1,7 +1,5 @@
 ---
 title: "Episode 2: Capacitors, magnetism and inductors"
-parent: Podcast
-nav_order: 2
 ---
 
 # Ham Radio Study Hour, Episode 2: Capacitors, magnetism and inductors
