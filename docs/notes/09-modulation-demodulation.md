@@ -4,6 +4,10 @@ title: "9. Modulation and demodulation"
 
 # Module 9: Modulation and demodulation
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep09-modulation-demodulation.mp3"></audio>
+
+Podcast: [listen to episode 9](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep09-modulation-demodulation.mp3) · [read the script](../podcast/scripts/ep09-modulation-demodulation.md)
+
 Modulation is how you put your voice (or Morse, or data) onto a radio wave. Demodulation is how the receiver takes it off again. The mode you choose, AM, FM, SSB or CW, decides how far you can talk, how clear you sound and how much of the band you use. Manual pages 65–67 and 76, plus General Grade pages 90–93.
 
 ## The big idea: a message riding a truck

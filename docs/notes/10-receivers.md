@@ -4,6 +4,10 @@ title: "10. Receivers"
 
 # Module 10: Receivers
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep10-receivers.mp3"></audio>
+
+Podcast: [listen to episode 10](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep10-receivers.mp3) · [read the script](../podcast/scripts/ep10-receivers.md)
+
 A receiver has three jobs: **pick out** one signal from thousands, **amplify** it from millionths of a volt to something useful, and **demodulate** it back into sound. This module covers how receivers are judged, the simple TRF design, the superheterodyne that almost every radio uses, and the extras a ham's communication receiver adds. Manual pages 68–73 and model questions on 138–144 lean heavily on this.
 
 ## The big idea: listening at a noisy party

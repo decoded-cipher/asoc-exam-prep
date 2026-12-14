@@ -4,6 +4,10 @@ title: "7. Transistors and amplifiers"
 
 # Module 7: Transistors and amplifiers
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep07-transistors-amplifiers.mp3"></audio>
+
+Podcast: [listen to episode 7](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep07-transistors-amplifiers.mp3) · [read the script](../podcast/scripts/ep07-transistors-amplifiers.md)
+
 A radio signal arriving at your antenna can be a millionth of a volt. A transistor lets a tiny signal control a much bigger current, so it can be made strong enough to drive a speaker or, in a transmitter, an antenna. This module covers how transistors work, the three ways to connect them, and the amplifier classes. Manual pages 50–58, plus General Grade pages 98–101.
 
 ## The big idea: a small hand opening a big gate

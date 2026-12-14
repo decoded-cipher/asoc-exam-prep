@@ -4,6 +4,10 @@ title: "6. Rectifiers and power supplies"
 
 # Module 6: Rectifiers and power supplies
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep06-rectifiers-power-supplies.mp3"></audio>
+
+Podcast: [listen to episode 6](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep06-rectifiers-power-supplies.mp3) · [read the script](../podcast/scripts/ep06-rectifiers-power-supplies.md)
+
 Your wall socket gives 230 V AC, but radios need low-voltage, rock-steady DC. A power supply does the conversion in four stages: transformer, rectifier, filter and regulator. Manual pages 43–49, plus General Grade page 102.
 
 ## The big idea: from a hand pump to a steady tap

@@ -4,6 +4,10 @@ title: "1. Electricity basics"
 
 # Module 1: Electricity basics
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep01-electricity-basics.mp3"></audio>
+
+Podcast: [listen to episode 1](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep01-electricity-basics.mp3) · [read the script](../podcast/scripts/ep01-electricity-basics.md)
+
 Everything in radio, from your handheld walkie-talkie to a satellite, runs on four ideas: charge, current, voltage and resistance. Get comfortable with these and every later module becomes easier. Manual pages 15–37.
 
 ## The big idea: electricity is like water in pipes

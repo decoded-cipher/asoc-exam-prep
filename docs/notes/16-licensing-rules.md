@@ -4,6 +4,10 @@ title: "16. Licensing rules"
 
 # Module 16: Licensing rules (Section B)
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep16-licensing-rules.mp3"></audio>
+
+Podcast: [listen to episode 16](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep16-licensing-rules.mp3) · [read the script](../podcast/scripts/ep16-licensing-rules.md)
+
 Section B is pure memory work, with no maths, so it is the easiest place to secure marks. This module covers who issues licences, who can get one, what you may and may not transmit, and your duties as a station owner. Manual pages 115–118, 122–123, 126 and 130–131.
 
 ## The big idea: a driving licence for the airwaves

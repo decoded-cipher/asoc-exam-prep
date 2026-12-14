@@ -4,6 +4,10 @@ title: "17. Operating procedure, Q codes and signals"
 
 # Module 17: Operating procedure, Q codes and signals (Section B)
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep17-operating-q-codes-signals.mp3"></audio>
+
+Podcast: [listen to episode 17](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep17-operating-q-codes-signals.mp3) · [read the script](../podcast/scripts/ep17-operating-q-codes-signals.md)
+
 This module is the "language" of amateur radio: the phonetic alphabet, Q codes, abbreviations, callsigns, emergency signals, signal reports and how a contact (a **QSO**) is made. These are guaranteed exam marks and you will use them on air every day. Manual pages 119–125 and 129.
 
 ## The big idea: a shared shorthand

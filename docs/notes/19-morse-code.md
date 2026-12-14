@@ -4,6 +4,10 @@ title: "19. Morse code"
 
 # Module 19: Morse code (General Grade)
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep19-morse-code.mp3"></audio>
+
+Podcast: [listen to episode 19](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep19-morse-code.mp3) · [read the script](../podcast/scripts/ep19-morse-code.md)
+
 The General Grade requires you to receive and send Morse at 8 words per minute. That is slow and very achievable with steady daily practice. This module gives you the code, the timing, the exam rules and a practice plan. Manual pages 134–137 and 13.
 
 ## The big idea: Morse is a language of sounds

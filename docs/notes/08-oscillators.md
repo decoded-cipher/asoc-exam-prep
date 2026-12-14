@@ -4,6 +4,10 @@ title: "8. Oscillators"
 
 # Module 8: Oscillators
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep08-oscillators.mp3"></audio>
+
+Podcast: [listen to episode 8](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep08-oscillators.mp3) · [read the script](../podcast/scripts/ep08-oscillators.md)
+
 An oscillator makes a steady AC signal at a chosen frequency from a plain DC supply. Every transmitter starts with one, and every superhet receiver has at least one inside. Manual pages 59–61.
 
 ## The big idea: the howl of a microphone

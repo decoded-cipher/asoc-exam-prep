@@ -4,6 +4,10 @@ title: "5. Semiconductors and diodes"
 
 # Module 5: Semiconductors and diodes
 
+<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep05-semiconductors-diodes.mp3"></audio>
+
+Podcast: [listen to episode 5](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep05-semiconductors-diodes.mp3) · [read the script](../podcast/scripts/ep05-semiconductors-diodes.md)
+
 Semiconductors are the reason a full HF transceiver fits in a lunchbox instead of a cupboard. This module explains what a semiconductor is, how adding impurities makes N-type and P-type material, and how joining the two creates the **diode**, a one-way valve for current. Manual pages 38–42, plus General Grade pages 97–98.
 
 ## The big idea: a one-way valve
