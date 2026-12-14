@@ -44,7 +44,8 @@ The syllabus also names the parts of the **ITU Radio Regulations** (2008 edition
 | Phonetic alphabet and figure code | Appendix 14 | Module 17 |
 | Callsign series allocated to India | Appendix 42 | Module 17 |
 
-Memory trick: the two appendices that are about words are 1 (how to name an emission) and 14 (how to spell letters aloud). Article 25 is the one written just for amateurs.
+> [!TIP]
+> Memory trick: the two appendices that are about words are 1 (how to name an emission) and 14 (how to spell letters aloud). Article 25 is the one written just for amateurs.
 
 ### Licence grades
 
@@ -79,7 +80,8 @@ Messages must be in **plain language** and limited to:
 
 ### What you must never transmit
 
-Memory trick: think of everything a broadcaster, a business, a politician or a gossip would send. All of it is banned.
+> [!TIP]
+> Memory trick: think of everything a broadcaster, a business, a politician or a gossip would send. All of it is banned.
 
 - Broadcast programmes, tape recordings, **music** or anything for entertainment value
 - **News**
@@ -168,15 +170,16 @@ The exam itself is the only step that needs study; everything else is paperwork.
 
 ## Exam traps and memory tricks
 
-- Licences are issued by the **WPC Wing**, not the Department of Posts or state governments.
-- The organisation behind the international Radio Regulations is the **ITU** (International Telecommunication Union).
-- Minimum age: **12** (Indian citizens). Reciprocal licence: **18**.
-- There are **two** licence grades.
-- Amateurs may **not** broadcast news.
-- Third-party messages: only when normal telecom **fails** in a calamity, for authorised officials.
-- Messages must be in **plain language**.
-- Mobile suffix **MO**; ship suffix **MS**.
-- Logbook kept **one year from the last entry**.
+> [!WARNING]
+> - Licences are issued by the **WPC Wing**, not the Department of Posts or state governments.
+> - The organisation behind the international Radio Regulations is the **ITU** (International Telecommunication Union).
+> - Minimum age: **12** (Indian citizens). Reciprocal licence: **18**.
+> - There are **two** licence grades.
+> - Amateurs may **not** broadcast news.
+> - Third-party messages: only when normal telecom **fails** in a calamity, for authorised officials.
+> - Messages must be in **plain language**.
+> - Mobile suffix **MO**; ship suffix **MS**.
+> - Logbook kept **one year from the last entry**.
 
 ## Quick check
 

@@ -124,13 +124,14 @@ The word **modem** is short for **mod**ulator-**dem**odulator, the same idea use
 
 ## Exam traps and memory tricks
 
-- Modulation means the **audio (low) frequency rides on the carrier (high) frequency**; the signal frequency is less than the carrier frequency.
-- AM sidebands: **fc + fm** and **fc − fm**.
-- SSB: carrier **and** one sideband removed; bandwidth halved; emission J3E.
-- FM: amplitude constant, less noise, more bandwidth, power constant.
-- Modulation index in FM is **inversely** proportional to the modulating frequency; in AM it is independent of it.
-- Pulse transmissions: peak power **much greater** than average power.
-- Demodulation = detection. AM uses a diode detector, FM a discriminator, SSB a product detector.
+> [!WARNING]
+> - Modulation means the **audio (low) frequency rides on the carrier (high) frequency**; the signal frequency is less than the carrier frequency.
+> - AM sidebands: **fc + fm** and **fc − fm**.
+> - SSB: carrier **and** one sideband removed; bandwidth halved; emission J3E.
+> - FM: amplitude constant, less noise, more bandwidth, power constant.
+> - Modulation index in FM is **inversely** proportional to the modulating frequency; in AM it is independent of it.
+> - Pulse transmissions: peak power **much greater** than average power.
+> - Demodulation = detection. AM uses a diode detector, FM a discriminator, SSB a product detector.
 
 ## Quick check
 

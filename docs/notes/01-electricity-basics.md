@@ -85,7 +85,8 @@ $$
 V = I \times R \qquad I = \frac{V}{R} \qquad R = \frac{V}{I}
 $$
 
-Memory trick: draw a triangle with V on top and I and R side by side underneath. Cover the one you want; what remains shows the formula. Cover V and you see I next to R, so V = I × R. Cover I and you see V over R, so I = V/R.
+> [!TIP]
+> Memory trick: draw a triangle with V on top and I and R side by side underneath. Cover the one you want; what remains shows the formula. Cover V and you see I next to R, so V = I × R. Cover I and you see V over R, so I = V/R.
 
 Ohm's law holds for ordinary metal resistors at steady temperature. It does not hold for semiconductors, arc lamps, electrolytes or vacuum valves, a favourite exam question.
 
@@ -111,7 +112,8 @@ Small resistors are too tiny to print numbers on, so they wear coloured bands. R
 
 Band 1 and band 2 are digits, band 3 is how many zeros to add, band 4 is tolerance (how far the real value may be from the marked value).
 
-Memory trick: "**B**B **ROY** of **G**reat **B**ritain had a **V**ery **G**ood **W**ife" gives Black, Brown, Red, Orange, Yellow, Green, Blue, Violet, Grey, White for 0 to 9.
+> [!TIP]
+> Memory trick: "**B**B **ROY** of **G**reat **B**ritain had a **V**ery **G**ood **W**ife" gives Black, Brown, Red, Orange, Yellow, Green, Blue, Violet, Grey, White for 0 to 9.
 
 ### Series and parallel
 
@@ -221,14 +223,15 @@ Series total = 3R. Parallel total = R/3, which is 9 times smaller. Since P = V²
 
 ## Exam traps and memory tricks
 
-- Resistivity depends only on the **material**, not on length or area. Resistance depends on all three.
-- "Ampere-second" is a unit of **charge** (coulomb), not power or energy.
-- Conductance is in **mho**; conductivity is in **mho per metre**; resistivity is in **ohm-metre**.
-- Parallel total is always **less than the smallest** resistor. If your parallel answer is bigger, you made a mistake.
-- Two 1 kΩ, 1/2 W resistors in series make **2 kΩ, 1 W**.
-- A 0 Ω resistor in parallel with anything gives 0 Ω: the short wins.
-- Ohm's law does **not** apply to semiconductors.
-- Heater elements use **nichrome**; fuses are not made of carbon.
+> [!WARNING]
+> - Resistivity depends only on the **material**, not on length or area. Resistance depends on all three.
+> - "Ampere-second" is a unit of **charge** (coulomb), not power or energy.
+> - Conductance is in **mho**; conductivity is in **mho per metre**; resistivity is in **ohm-metre**.
+> - Parallel total is always **less than the smallest** resistor. If your parallel answer is bigger, you made a mistake.
+> - Two 1 kΩ, 1/2 W resistors in series make **2 kΩ, 1 W**.
+> - A 0 Ω resistor in parallel with anything gives 0 Ω: the short wins.
+> - Ohm's law does **not** apply to semiconductors.
+> - Heater elements use **nichrome**; fuses are not made of carbon.
 
 ## Quick check
 

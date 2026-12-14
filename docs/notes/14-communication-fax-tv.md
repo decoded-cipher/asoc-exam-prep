@@ -110,12 +110,13 @@ In 1958, a group of hams set out to send pictures over HF. The answer was to sen
 
 ## Exam traps and memory tricks
 
-- Digital: more tolerant of noise, error-checked, flexible. Analog: noise accumulates.
-- Pulse modulation is typically used in **radar**; PCM converts analog to digital.
-- HF fax uses an **FM subcarrier**: black 1500 Hz, white 2300 Hz, to fight fading.
-- Fax standards: drum speed, scanning density, modulation.
-- SSTV fits in a **3 kHz** channel; fast-scan TV needs about **6 MHz**, so UHF and above.
-- Emissions: A3C / F3C fax, A3F fast-scan TV, F1B / F2B RTTY.
+> [!WARNING]
+> - Digital: more tolerant of noise, error-checked, flexible. Analog: noise accumulates.
+> - Pulse modulation is typically used in **radar**; PCM converts analog to digital.
+> - HF fax uses an **FM subcarrier**: black 1500 Hz, white 2300 Hz, to fight fading.
+> - Fax standards: drum speed, scanning density, modulation.
+> - SSTV fits in a **3 kHz** channel; fast-scan TV needs about **6 MHz**, so UHF and above.
+> - Emissions: A3C / F3C fax, A3F fast-scan TV, F1B / F2B RTTY.
 
 ## Quick check
 

@@ -111,13 +111,14 @@ In ham radio you meet this constantly. A transmitter is designed for 50 Ω; an a
 
 ## Exam traps and memory tricks
 
-- Turns ratio is defined as Ns/Np in one part of the manual and Np:Ns in another. Read each question carefully. What always holds: voltage follows turns, current goes the opposite way.
-- Step-up means **more** secondary turns and a ratio **greater than 1** (taking Ns/Np).
-- Transformers work on AC only, through **mutual** induction.
-- Core losses: **hysteresis** (reduce with silicon steel) and **eddy currents** (reduce with laminations). Copper losses: I²R in the windings.
-- Eddy loss rises with the square of frequency and falls with thinner laminations.
-- Impedance ratio = (turns ratio)². So turns ratio = √(impedance ratio).
-- RF transformers use **air** or **powdered iron** cores; IF transformers use **ferrite**; power and audio transformers use **laminated iron**.
+> [!WARNING]
+> - Turns ratio is defined as Ns/Np in one part of the manual and Np:Ns in another. Read each question carefully. What always holds: voltage follows turns, current goes the opposite way.
+> - Step-up means **more** secondary turns and a ratio **greater than 1** (taking Ns/Np).
+> - Transformers work on AC only, through **mutual** induction.
+> - Core losses: **hysteresis** (reduce with silicon steel) and **eddy currents** (reduce with laminations). Copper losses: I²R in the windings.
+> - Eddy loss rises with the square of frequency and falls with thinner laminations.
+> - Impedance ratio = (turns ratio)². So turns ratio = √(impedance ratio).
+> - RF transformers use **air** or **powdered iron** cores; IF transformers use **ferrite**; power and audio transformers use **laminated iron**.
 
 ## Quick check
 

@@ -106,12 +106,13 @@ $$
 
 ## Exam traps and memory tricks
 
-- Half-wave: **1 diode, 40.6%, ripple 50 Hz**. Full-wave: **2 diodes + centre tap, 81.2%, ripple 100 Hz**. Bridge: **4 diodes, no centre tap**.
-- In a bridge, **two** diodes conduct on each half-cycle.
-- A diode alone gives **pulsating DC**, not smooth DC.
-- Filters remove ripple; regulators hold voltage constant.
-- A Zener is used **reverse biased** for regulation.
-- Switching regulators are **more efficient** and **lighter** than linear ones.
+> [!WARNING]
+> - Half-wave: **1 diode, 40.6%, ripple 50 Hz**. Full-wave: **2 diodes + centre tap, 81.2%, ripple 100 Hz**. Bridge: **4 diodes, no centre tap**.
+> - In a bridge, **two** diodes conduct on each half-cycle.
+> - A diode alone gives **pulsating DC**, not smooth DC.
+> - Filters remove ripple; regulators hold voltage constant.
+> - A Zener is used **reverse biased** for regulation.
+> - Switching regulators are **more efficient** and **lighter** than linear ones.
 
 ## Quick check
 

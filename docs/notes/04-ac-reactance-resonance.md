@@ -61,7 +61,8 @@ In each basic component, voltage and current have a fixed phase relationship:
 - **Inductor**: voltage **leads** current by 90° (the coil resists current changing, so current lags behind).
 - **Capacitor**: current **leads** voltage by 90° (current must flow in first to build up the voltage).
 
-Memory trick: **CIVIL**. In a **C**apacitor, **I** comes before **V**; **V** comes before **I** in an inductor (**L**).
+> [!TIP]
+> Memory trick: **CIVIL**. In a **C**apacitor, **I** comes before **V**; **V** comes before **I** in an inductor (**L**).
 
 ### Reactance
 
@@ -180,13 +181,14 @@ Example: a circuit tuned to 7 MHz with a Q of 100 has a bandwidth of 7,000,000 /
 
 ## Exam traps and memory tricks
 
-- RMS = 0.707 × peak. Average = 0.637 × peak. Peak = 1.414 × RMS.
-- XL goes **up** with frequency; XC goes **down**.
-- At resonance, XL = XC, and the impedance is **purely resistive**.
-- Series resonance: **minimum** impedance, **maximum** current. Parallel resonance: **maximum** impedance.
-- Power factor = R/Z = cos φ.
-- Remember CIVIL for phase.
-- Wavelength in metres = 300 ÷ frequency in MHz.
+> [!WARNING]
+> - RMS = 0.707 × peak. Average = 0.637 × peak. Peak = 1.414 × RMS.
+> - XL goes **up** with frequency; XC goes **down**.
+> - At resonance, XL = XC, and the impedance is **purely resistive**.
+> - Series resonance: **minimum** impedance, **maximum** current. Parallel resonance: **maximum** impedance.
+> - Power factor = R/Z = cos φ.
+> - Remember CIVIL for phase.
+> - Wavelength in metres = 300 ÷ frequency in MHz.
 
 ## Quick check
 

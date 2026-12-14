@@ -132,13 +132,14 @@ All receivers generate some internal noise from the random movement of electrons
 
 ## Exam traps and memory tricks
 
-- Superhet chain: **RF amp → mixer (+ LO) → IF amp → detector → AF amp**. Mnemonic: "**R**adio **M**akes **I**ndians **D**ance **A**ll night".
-- Typical IF: **455 kHz**. The detector output is in the **audio frequency** range.
-- Sensitivity is largely governed by the **RF** stage; selectivity by the tuned circuits, especially the **IF**.
-- Image frequency = signal + 2 × IF (LO above). Reduce it with RF pre-selection or a higher IF.
-- BFO makes **CW** audible; product detector for **SSB**.
-- AGC = AVC. Squelch = muting = quieting.
-- Noise in a receiver is expressed as **S/N ratio** (or noise figure).
+> [!WARNING]
+> - Superhet chain: **RF amp → mixer (+ LO) → IF amp → detector → AF amp**. Mnemonic: "**R**adio **M**akes **I**ndians **D**ance **A**ll night".
+> - Typical IF: **455 kHz**. The detector output is in the **audio frequency** range.
+> - Sensitivity is largely governed by the **RF** stage; selectivity by the tuned circuits, especially the **IF**.
+> - Image frequency = signal + 2 × IF (LO above). Reduce it with RF pre-selection or a higher IF.
+> - BFO makes **CW** audible; product detector for **SSB**.
+> - AGC = AVC. Squelch = muting = quieting.
+> - Noise in a receiver is expressed as **S/N ratio** (or noise figure).
 
 ## Quick check
 

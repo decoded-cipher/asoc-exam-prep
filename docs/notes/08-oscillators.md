@@ -105,13 +105,14 @@ A stable oscillator gives your transmitter a clean, steady note. A poor one caus
 
 ## Exam traps and memory tricks
 
-- An oscillator is an amplifier with **positive** feedback.
-- Oscillators make **constant-amplitude** waves (the manual's answer to "radio waves of constant amplitude can be generated with").
-- Hartley = **tapped coil**; Colpitts = **tapped capacitors**.
-- Crystal: **highest stability**, Q about 10,000, but **fixed frequency** and **low power**.
-- Piezoelectric materials: quartz, Rochelle salt, tourmaline.
-- An LC tank's oscillations are **damped** by losses; feedback makes them **undamped**.
-- Use a **regulated** supply and a **buffer** to stop drift and chirp.
+> [!WARNING]
+> - An oscillator is an amplifier with **positive** feedback.
+> - Oscillators make **constant-amplitude** waves (the manual's answer to "radio waves of constant amplitude can be generated with").
+> - Hartley = **tapped coil**; Colpitts = **tapped capacitors**.
+> - Crystal: **highest stability**, Q about 10,000, but **fixed frequency** and **low power**.
+> - Piezoelectric materials: quartz, Rochelle salt, tourmaline.
+> - An LC tank's oscillations are **damped** by losses; feedback makes them **undamped**.
+> - Use a **regulated** supply and a **buffer** to stop drift and chirp.
 
 ## Quick check
 

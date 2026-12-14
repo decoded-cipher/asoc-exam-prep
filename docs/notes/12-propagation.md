@@ -37,7 +37,8 @@ Radio waves are electromagnetic waves, the same family as light, travelling at 3
 | SHF | 3–30 GHz | 10–1 cm | Centimetric |
 | EHF | 30–300 GHz | 10–1 mm | Millimetric |
 
-Memory trick: each band is ten times the one before, and the pattern "3 to 30" repeats. Higher frequency means shorter wavelength.
+> [!TIP]
+> Memory trick: each band is ten times the one before, and the pattern "3 to 30" repeats. Higher frequency means shorter wavelength.
 
 ### Ground wave
 
@@ -131,14 +132,15 @@ Why it matters for radio: sometimes a layer of warm air sits on top of cooler ai
 
 ## Exam traps and memory tricks
 
-- The ionosphere has **D, E, F1, F2** layers. D is the lowest (\~70 km) and absorbs. **F2** is the most important for HF.
-- At night D and E disappear; F1 and F2 **merge** into one F layer.
-- Skip zone: the gap between where ground wave ends and sky wave returns. Skip distance: transmitter to first sky-wave return. It is **not** about the receiver.
-- 7100 kHz (HF) travels long distances by **ionospheric** propagation.
-- VHF/UHF: line of sight. Height matters more than power.
-- 30–300 MHz is **VHF**; 300–3000 MHz is **UHF**.
-- Fading remedies: AVC and diversity reception.
-- Troposphere: weather layer, temperature falls with height, tropopause at the top.
+> [!WARNING]
+> - The ionosphere has **D, E, F1, F2** layers. D is the lowest (\~70 km) and absorbs. **F2** is the most important for HF.
+> - At night D and E disappear; F1 and F2 **merge** into one F layer.
+> - Skip zone: the gap between where ground wave ends and sky wave returns. Skip distance: transmitter to first sky-wave return. It is **not** about the receiver.
+> - 7100 kHz (HF) travels long distances by **ionospheric** propagation.
+> - VHF/UHF: line of sight. Height matters more than power.
+> - 30–300 MHz is **VHF**; 300–3000 MHz is **UHF**.
+> - Fading remedies: AVC and diversity reception.
+> - Troposphere: weather layer, temperature falls with height, tropopause at the top.
 
 ## Quick check
 

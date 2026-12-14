@@ -160,13 +160,14 @@ Most adults reach 8 wpm in 4–8 weeks of daily practice. Everyone hits a platea
 
 ## Exam traps and memory tricks
 
-- Speed: **8 wpm** for General Grade; no Morse test for Restricted.
-- Dash = **3** dots. Gap between letters = **3** dots. Gap between words = **7** dots.
-- Test signal: **VVV**. Distress: **SOS** (··· −−− ···).
-- ··−· is **F**.
-- Figures and punctuation count as **2 characters**.
-- More than **5 errors** fails; **1 minute** error-free passes receiving.
-- Pass **receiving and sending together**.
+> [!WARNING]
+> - Speed: **8 wpm** for General Grade; no Morse test for Restricted.
+> - Dash = **3** dots. Gap between letters = **3** dots. Gap between words = **7** dots.
+> - Test signal: **VVV**. Distress: **SOS** (··· −−− ···).
+> - ··−· is **F**.
+> - Figures and punctuation count as **2 characters**.
+> - More than **5 errors** fails; **1 minute** error-free passes receiving.
+> - Pass **receiving and sending together**.
 
 ## Quick check
 

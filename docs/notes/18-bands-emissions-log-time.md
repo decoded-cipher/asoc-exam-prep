@@ -60,7 +60,8 @@ Now you can decode any code yourself:
 | A3C / F3C | AM / FM, analog, facsimile | Fax |
 | A3F | AM, analog, television | Fast-scan TV |
 
-Memory trick: the 1st symbol says **how** (modulation), the 2nd says **with what** (signal type), the 3rd says **what for** (information).
+> [!TIP]
+> Memory trick: the 1st symbol says **how** (modulation), the 2nd says **with what** (signal type), the 3rd says **what for** (information).
 
 ### Authorised bands (as given in the manual)
 
@@ -165,15 +166,16 @@ Watch the date change: early morning IST is still the previous day in UTC.
 
 ## Exam traps and memory tricks
 
-- 1st symbol = type of modulation of the main carrier; 3rd symbol = type of information.
-- A1A = Morse; J3E = SSB suppressed carrier; F3E = FM voice; A3E = AM voice; F1B = RTTY.
-- 40 m in India: **7.000–7.200 MHz**. 20 m: **14.000–14.350 MHz**. 70 cm: **434–438 MHz**.
-- Restricted Grade: **50 W** on HF, **10 W** on 144–146 MHz.
-- Repeater shift on VHF: **600 kHz**.
-- Log in **IST**, kept **one year from the last entry**, in a **bound** book.
-- HX = no fixed hours (amateurs); HJ = day; HN = night; H24 = all day.
-- Standard time station in India: **ATA**, run by **NPL**.
-- IST = UTC + 5:30.
+> [!WARNING]
+> - 1st symbol = type of modulation of the main carrier; 3rd symbol = type of information.
+> - A1A = Morse; J3E = SSB suppressed carrier; F3E = FM voice; A3E = AM voice; F1B = RTTY.
+> - 40 m in India: **7.000–7.200 MHz**. 20 m: **14.000–14.350 MHz**. 70 cm: **434–438 MHz**.
+> - Restricted Grade: **50 W** on HF, **10 W** on 144–146 MHz.
+> - Repeater shift on VHF: **600 kHz**.
+> - Log in **IST**, kept **one year from the last entry**, in a **bound** book.
+> - HX = no fixed hours (amateurs); HJ = day; HN = night; H24 = all day.
+> - Standard time station in India: **ATA**, run by **NPL**.
+> - IST = UTC + 5:30.
 
 ## Quick check
 

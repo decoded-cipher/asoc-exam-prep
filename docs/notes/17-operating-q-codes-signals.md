@@ -191,15 +191,16 @@ A **QSL card** is a postcard-sized **written confirmation of a contact**. It sho
 
 ## Exam traps and memory tricks
 
-- QRM = man-made interference; QRN = natural static.
-- QRZ = Who is calling me? QTH = location. QRL = Are you busy? QRV = Are you ready? QRH = Does my frequency vary?
-- QRX 1600 = "I will call you again at 1600 hours" (4 pm).
-- **QSV** is the test signal Q code. Test signals: VVV in Morse, max **30 seconds**.
-- Priority: **Distress > Urgency > Safety > ordinary traffic**.
-- MAYDAY = distress; PAN PAN = urgency; SÉCURITÉ / TTT = safety (weather).
-- R in RST = Readability (1–5); S = Strength (1–9); T = Tone (1–9). S9 = extremely strong.
-- CL = closing down. CQ = general call. DE = this is. NIL = nothing for you. Roger = received fully.
-- Callsign every **10 minutes**. India's blocks: **ATA–AWZ, VTA–VWZ, 8TA–8YZ**.
+> [!WARNING]
+> - QRM = man-made interference; QRN = natural static.
+> - QRZ = Who is calling me? QTH = location. QRL = Are you busy? QRV = Are you ready? QRH = Does my frequency vary?
+> - QRX 1600 = "I will call you again at 1600 hours" (4 pm).
+> - **QSV** is the test signal Q code. Test signals: VVV in Morse, max **30 seconds**.
+> - Priority: **Distress > Urgency > Safety > ordinary traffic**.
+> - MAYDAY = distress; PAN PAN = urgency; SÉCURITÉ / TTT = safety (weather).
+> - R in RST = Readability (1–5); S = Strength (1–9); T = Tone (1–9). S9 = extremely strong.
+> - CL = closing down. CQ = general call. DE = this is. NIL = nothing for you. Roger = received fully.
+> - Callsign every **10 minutes**. India's blocks: **ATA–AWZ, VTA–VWZ, 8TA–8YZ**.
 
 ## Quick check
 

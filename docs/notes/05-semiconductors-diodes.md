@@ -43,7 +43,8 @@ Pure silicon conducts too poorly to be useful. Adding a tiny trace of another el
 | Majority carriers | Electrons (negative) | Holes (positive) |
 | Minority carriers | Holes | Electrons |
 
-Memory trick: **N** for **N**egative carriers (electrons) and fiv**e** has an extra; **P** for **P**ositive carriers (holes) and three is short of four.
+> [!TIP]
+> Memory trick: **N** for **N**egative carriers (electrons) and fiv**e** has an extra; **P** for **P**ositive carriers (holes) and three is short of four.
 
 Note that both types are electrically neutral overall. "N" and "P" describe which carrier does most of the work, not a net charge.
 
@@ -80,7 +81,8 @@ The symbol is an arrow pointing at a bar.
 - The **bar** side is the **cathode**, the N-type material. On a real diode it is marked by a painted band.
 - Conventional current flows in the direction the arrow points, when forward biased.
 
-Memory trick: the bar is "**N**ot pointing", so it is **N**-type.
+> [!TIP]
+> Memory trick: the bar is "**N**ot pointing", so it is **N**-type.
 
 ### Other diodes worth knowing
 
@@ -107,15 +109,16 @@ Memory trick: the bar is "**N**ot pointing", so it is **N**-type.
 
 ## Exam traps and memory tricks
 
-- Semiconductor resistance **falls** with temperature; metal resistance **rises**.
-- A pure semiconductor at **0 K** is an **insulator**.
-- N-type dopants: **P, As, Sb** (group V). P-type dopants: **B, Al, Ga, In** (group III). "Phosphorus makes N-type" catches many people, because P sounds like P-type.
-- Holes are **missing electrons**, not protons.
-- The depletion layer contains **immobile ions**, created by **diffusion** of carriers.
-- Forward bias **reduces** the barrier width; reverse bias **increases** it.
-- Reverse current is due to **minority carriers** (drift).
-- Silicon barrier about **0.7 V**, germanium about **0.3 V**.
-- A device that passes current one way but almost none when the battery is reversed is a **PN junction (diode)**.
+> [!WARNING]
+> - Semiconductor resistance **falls** with temperature; metal resistance **rises**.
+> - A pure semiconductor at **0 K** is an **insulator**.
+> - N-type dopants: **P, As, Sb** (group V). P-type dopants: **B, Al, Ga, In** (group III). "Phosphorus makes N-type" catches many people, because P sounds like P-type.
+> - Holes are **missing electrons**, not protons.
+> - The depletion layer contains **immobile ions**, created by **diffusion** of carriers.
+> - Forward bias **reduces** the barrier width; reverse bias **increases** it.
+> - Reverse current is due to **minority carriers** (drift).
+> - Silicon barrier about **0.7 V**, germanium about **0.3 V**.
+> - A device that passes current one way but almost none when the battery is reversed is a **PN junction (diode)**.
 
 ## Quick check
 

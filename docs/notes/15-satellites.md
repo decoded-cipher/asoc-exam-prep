@@ -66,7 +66,8 @@ Analogy for the second law: a skater pulling in their arms spins faster.
 | True anomaly | The actual angle from perigee to the satellite, measured at Earth's centre |
 | Sub-satellite point | The point on Earth directly beneath the satellite |
 
-Memory trick: **A**pogee = **A**way; **P**erigee = **P**roximity.
+> [!TIP]
+> Memory trick: **A**pogee = **A**way; **P**erigee = **P**roximity.
 
 ### What a satellite is made of
 
@@ -120,14 +121,15 @@ Amateur satellites are called **OSCAR**: **O**rbiting **S**atellite **C**arrying
 
 ## Exam traps and memory tricks
 
-- GEO: period **24 hours**, over the **equator**, appears fixed.
-- LEO: around **400 km**, about **90 minutes** per orbit.
-- Kepler 1: ellipse. Kepler 2: equal areas in equal times. Kepler 3: T² ∝ a³.
-- Apogee farthest, perigee nearest.
-- Satellite **transponder**: receives uplink, changes frequency, transmits downlink.
-- **Doppler shift** is the frequency change from the satellite's motion.
-- Amateur satellites are called **OSCAR**.
-- Solar cells plus **batteries** for eclipses.
+> [!WARNING]
+> - GEO: period **24 hours**, over the **equator**, appears fixed.
+> - LEO: around **400 km**, about **90 minutes** per orbit.
+> - Kepler 1: ellipse. Kepler 2: equal areas in equal times. Kepler 3: T² ∝ a³.
+> - Apogee farthest, perigee nearest.
+> - Satellite **transponder**: receives uplink, changes frequency, transmits downlink.
+> - **Doppler shift** is the frequency change from the satellite's motion.
+> - Amateur satellites are called **OSCAR**.
+> - Solar cells plus **batteries** for eclipses.
 
 ## Quick check
 

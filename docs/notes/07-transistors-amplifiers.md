@@ -31,7 +31,8 @@ A bipolar transistor is a sandwich of three semiconductor layers, which means tw
 
 In the symbol, the arrow is always on the emitter and points the way conventional current flows, from P to N. For NPN it points **out**; for PNP it points **in**.
 
-Memory trick: NPN = "**N**ot **P**ointing i**N**". PNP = "**P**oints i**N** **P**roudly".
+> [!TIP]
+> Memory trick: NPN = "**N**ot **P**ointing i**N**". PNP = "**P**oints i**N** **P**roudly".
 
 ### How it amplifies
 
@@ -154,14 +155,15 @@ Before transistors, amplifiers used vacuum tubes (valves). In a triode the signa
 
 ## Exam traps and memory tricks
 
-- For amplification: **base-emitter forward, collector-base reverse**.
-- The **emitter** is the most heavily doped; the **base** is thin and lightly doped.
-- Majority carriers in NPN are **electrons**; in an NPN, electrons flow from emitter to collector.
-- β = Ic/Ib (20–500); α = Ic/Ie (just under 1).
-- Common emitter output is **180° out of phase**; it gives the highest power gain.
-- Common collector = emitter follower: high input, low output impedance, voltage gain about 1.
-- Class C is **not** used for audio because of distortion; it is the most efficient.
-- In a triode, the signal goes to the **grid**.
+> [!WARNING]
+> - For amplification: **base-emitter forward, collector-base reverse**.
+> - The **emitter** is the most heavily doped; the **base** is thin and lightly doped.
+> - Majority carriers in NPN are **electrons**; in an NPN, electrons flow from emitter to collector.
+> - β = Ic/Ib (20–500); α = Ic/Ie (just under 1).
+> - Common emitter output is **180° out of phase**; it gives the highest power gain.
+> - Common collector = emitter follower: high input, low output impedance, voltage gain about 1.
+> - Class C is **not** used for audio because of distortion; it is the most efficient.
+> - In a triode, the signal goes to the **grid**.
 
 ## Quick check
 

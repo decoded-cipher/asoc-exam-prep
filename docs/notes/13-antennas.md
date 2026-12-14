@@ -151,16 +151,17 @@ Your licence requires that aerials must not cross over or be able to fall onto p
 
 ## Exam traps and memory tricks
 
-- Half-wave dipole impedance: about **72 Ω** (some texts say 73). Folded dipole: about **288–300 Ω**.
-- Dipole: current maximum at the **centre**, voltage maximum at the **ends**; current distribution is **sinusoidal**.
-- Polarisation is defined by the **E field**.
-- Yagi director is **shorter** than the driven element; reflector is longer.
-- Radar uses **parabolic dishes**. TV reception usually uses a **Yagi**. **Helical** antennas give circular polarisation.
-- Decreasing Q **increases** bandwidth.
-- Capacitive top loading makes an antenna electrically **longer**.
-- Ratio of forward to backward radiation = **front-to-back ratio**.
-- Adjust an antenna matching unit for **minimum reflected power**.
-- Directional antennas minimise radiation and reception in unwanted directions.
+> [!WARNING]
+> - Half-wave dipole impedance: about **72 Ω** (some texts say 73). Folded dipole: about **288–300 Ω**.
+> - Dipole: current maximum at the **centre**, voltage maximum at the **ends**; current distribution is **sinusoidal**.
+> - Polarisation is defined by the **E field**.
+> - Yagi director is **shorter** than the driven element; reflector is longer.
+> - Radar uses **parabolic dishes**. TV reception usually uses a **Yagi**. **Helical** antennas give circular polarisation.
+> - Decreasing Q **increases** bandwidth.
+> - Capacitive top loading makes an antenna electrically **longer**.
+> - Ratio of forward to backward radiation = **front-to-back ratio**.
+> - Adjust an antenna matching unit for **minimum reflected power**.
+> - Directional antennas minimise radiation and reception in unwanted directions.
 
 ## Quick check
 

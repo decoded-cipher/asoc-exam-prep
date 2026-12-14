@@ -116,12 +116,13 @@ You must know you are inside an amateur band. The rules require a reliable frequ
 
 ## Exam traps and memory tricks
 
-- The buffer amplifier **isolates the oscillator** and improves stability. It is usually class A.
-- The final RF amplifier is the last stage before the antenna; for AM, CW and FM it is often **class C**.
-- SSB: **balanced modulator** removes the carrier; **sideband filter** removes one sideband.
-- Keep the key bar at **earth potential**.
-- Chirp: cured by a buffer and a regulated supply. Key clicks: cured by shaping. Harmonics: cured by a low-pass filter.
-- Neutralisation stops self-oscillation through inter-electrode capacitance.
+> [!WARNING]
+> - The buffer amplifier **isolates the oscillator** and improves stability. It is usually class A.
+> - The final RF amplifier is the last stage before the antenna; for AM, CW and FM it is often **class C**.
+> - SSB: **balanced modulator** removes the carrier; **sideband filter** removes one sideband.
+> - Keep the key bar at **earth potential**.
+> - Chirp: cured by a buffer and a regulated supply. Key clicks: cured by shaping. Harmonics: cured by a low-pass filter.
+> - Neutralisation stops self-oscillation through inter-electrode capacitance.
 
 ## Quick check
 

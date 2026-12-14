@@ -72,7 +72,8 @@ The "straight-line" names just describe how the plates are shaped, so that turni
 - **Parallel** capacitors simply add: C = C1 + C2 + … It is like making the plates bigger.
 - **Series** capacitors combine like parallel resistors, so the total is smaller than the smallest: 1/C = 1/C1 + 1/C2 + … It is like making the dielectric thicker.
 
-Memory trick: capacitors do everything "backwards" compared with resistors.
+> [!TIP]
+> Memory trick: capacitors do everything "backwards" compared with resistors.
 
 ## Magnetism
 
@@ -151,13 +152,14 @@ Inductance (L) is measured in henries (H); radio coils are usually microhenries 
 
 ## Exam traps and memory tricks
 
-- Capacitance is **directly** proportional to plate area and **inversely** proportional to plate spacing.
-- Capacitors in series give **less** than the smallest one. Capacitors in parallel **add**.
-- 1 weber = 10⁸ maxwell (the manual misprints this as 10). Flux density: tesla (MKS), gauss (CGS).
-- MMF = N × I, in ampere-turns. Reluctance is opposition to magnetic flux.
-- An inductor opposes a **change** in current; a capacitor opposes a **change** in voltage.
-- Transformers work on **mutual** inductance.
-- Coupling coefficient k runs from 0 to 1. k = 1 is maximum (unity) coupling.
+> [!WARNING]
+> - Capacitance is **directly** proportional to plate area and **inversely** proportional to plate spacing.
+> - Capacitors in series give **less** than the smallest one. Capacitors in parallel **add**.
+> - 1 weber = 10⁸ maxwell (the manual misprints this as 10). Flux density: tesla (MKS), gauss (CGS).
+> - MMF = N × I, in ampere-turns. Reluctance is opposition to magnetic flux.
+> - An inductor opposes a **change** in current; a capacitor opposes a **change** in voltage.
+> - Transformers work on **mutual** inductance.
+> - Coupling coefficient k runs from 0 to 1. k = 1 is maximum (unity) coupling.
 
 ## Quick check
 
