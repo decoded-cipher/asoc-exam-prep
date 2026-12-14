@@ -9,6 +9,9 @@ copyright: Notes under CC BY-SA 4.0
 theme:
   name: material
   language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
   icon:
     logo: material/radio-tower
     repo: fontawesome/brands/github
@@ -19,15 +22,15 @@ theme:
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to system preference
@@ -60,6 +63,9 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.betterem
+
+extra:
+  generator: false
 
 extra_javascript:
   - javascripts/mathjax.js
