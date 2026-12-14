@@ -245,10 +245,105 @@
 [data-md-color-scheme="slate"] .md-typeset img { background: #fff; padding: 4px; }
 .md-typeset audio { width: 100%; margin: 0.4rem 0 0.2rem; }
 
-/* Mobile header uses the same plain look */
-@media screen and (max-width: 76.1875em) {
-  .md-nav--primary .md-nav__title { background: var(--gb-bg-sidebar); color: var(--gb-text); }
-  .md-nav--primary .md-nav__title[for="__drawer"] { background: var(--gb-bg); }
+/* ---------- Mobile drawer: one collapsible tree, like GitBook ---------- */
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar--primary {
+    left: calc(-1 * min(20rem, 85vw)) !important;
+    width: min(20rem, 85vw);
+    background: var(--gb-bg);
+  }
+  [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+    transform: translateX(min(20rem, 85vw));
+  }
+  .md-sidebar--primary .md-sidebar__scrollwrap { overflow-y: auto; }
+  .md-nav--primary,
+  .md-nav--primary .md-nav { background: var(--gb-bg); }
+
+  /* Drawer header: site name, plain */
+  .md-nav--primary > .md-nav__title,
+  .md-nav--primary .md-nav__title[for="__drawer"] {
+    height: auto;
+    padding: 1rem 1rem 0.8rem;
+    background-color: var(--gb-bg);
+    color: var(--gb-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.6;
+    border-bottom: 1px solid var(--gb-border);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .md-nav--primary > .md-nav__title .md-nav__button.md-logo {
+    position: static;
+    margin: 0;
+    padding: 0;
+    color: var(--gb-accent);
+  }
+  .md-nav--primary > .md-nav__title .md-logo svg { height: 1.2rem; width: 1.2rem; }
+  .md-nav__source {
+    background: var(--gb-bg-subtle);
+    color: var(--gb-text-muted);
+    border-bottom: 1px solid var(--gb-border);
+  }
+
+  /* Rows: no dividers, compact, rounded active pill */
+  .md-nav--primary .md-nav__list { padding: 0.4rem 0.6rem; }
+  .md-nav--primary .md-nav__item { border-top: none; padding: 0; }
+  .md-nav--primary .md-nav__link {
+    padding: 0.45em 0.6em;
+    margin: 0.1em 0;
+    font-size: 0.78rem;
+  }
+  .md-nav--primary .md-nav__link.md-nav__container {
+    padding: 0;
+    margin: 0;
+    align-items: center;
+  }
+  .md-nav--primary .md-nav__container > a.md-nav__link {
+    flex: 1;
+    padding: 0.45em 0.6em;
+    margin: 0;
+  }
+  .md-nav--primary .md-nav__container > label.md-nav__link {
+    flex: 0 0 auto;
+    width: auto;
+    height: auto;
+    padding: 0.45em 0.6em;
+    margin: 0;
+    color: var(--gb-text-muted);
+  }
+  .md-nav--primary .md-nav__container .md-nav__icon { width: 1rem; height: 1rem; }
+  .md-nav--primary .md-nav__container .md-nav__icon::after { width: 1rem; height: 1rem; }
+
+  /* Show sub-sections inline instead of sliding in a new panel */
+  .md-nav--primary .md-nav__item--nested > .md-nav {
+    position: static;
+    transform: none;
+    visibility: visible;
+    opacity: 1;
+    display: none;
+    box-shadow: none;
+  }
+  .md-nav--primary .md-nav__toggle:checked ~ .md-nav { display: block; }
+  .md-nav--primary .md-nav__item--nested > .md-nav > .md-nav__title { display: none; }
+  .md-nav--primary .md-nav__item--nested > .md-nav > .md-nav__list {
+    padding: 0 0 0 0.6rem;
+    margin-left: 0.6rem;
+    border-left: 1px solid var(--gb-border);
+  }
+
+  /* Chevron: right when closed, down when open */
+  .md-nav--primary .md-nav__item--nested .md-nav__icon { transition: transform 0.15s; }
+  .md-nav--primary .md-nav__toggle:checked ~ .md-nav__link .md-nav__icon,
+  .md-nav--primary .md-nav__toggle:checked ~ .md-nav__container .md-nav__icon { transform: rotate(90deg); }
+
+  /* Hide the "on this page" list inside the drawer; it is long on phones */
+  .md-nav--primary .md-nav--secondary { display: none; }
+  /* The current page: hide Material's "open table of contents" row and show the
+     plain link in its place, so it reads like any other page in the list */
+  .md-nav--primary label.md-nav__link[for="__toc"] { display: none; }
+  .md-nav--primary label.md-nav__link[for="__toc"] ~ a.md-nav__link { display: flex; }
 }
 
 /* Section rows hold a link and a toggle; keep them aligned with plain rows */
