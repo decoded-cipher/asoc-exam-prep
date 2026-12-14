@@ -1,10 +1,10 @@
 # ASOC Exam Prep
 
-Free study material for India's amateur (ham) radio licence exam, the **Amateur Station Operator's Certificate (ASOC)** run by the WPC Wing of the Department of Telecommunications. It covers everything for the **General Grade**, which includes all of the Restricted Grade material.
+My notes from studying for India's amateur (ham) radio licence exam, the **Amateur Station Operator's Certificate (ASOC)** run by the WPC Wing of the Department of Telecommunications. I'm preparing for the **General Grade**, so they cover all of the Restricted Grade material as well. I've kept them public in case they help someone else on the same path.
 
-Read it as a website: **[https://decoded-cipher.github.io/asoc-exam-prep/](https://decoded-cipher.github.io/asoc-exam-prep/)**
+The same notes as a website: **[https://decoded-cipher.github.io/asoc-exam-prep/](https://decoded-cipher.github.io/asoc-exam-prep/)**
 
-The notes are written for people without an electronics background: plain language, everyday analogies, worked examples, real-world facts, exam traps and a quick quiz in every module.
+I don't have an electronics background, so the notes stick to plain language, everyday analogies and worked examples, with exam traps and a short quiz at the end of each module.
 
 ## What is here
 
@@ -44,12 +44,12 @@ These notes follow the **NIAR Study Manual for ASOC Restricted and General Grade
 
 The manual follows the old 1978 licensing rules. The exam is now governed by the Telecommunications (Amateur Services) Rules, 2024, and applications are made on the DoT [Saral Sanchar portal](https://eservices.dot.gov.in/amateur-station-operator-certificate-asoc). Module 16 explains what changed. Always check current fees, pass marks and band plans on the official DoT pages before your exam.
 
-## Contributing
+## Corrections
 
-Spotted a mistake or something that is out of date? Please [open an issue](https://github.com/decoded-cipher/asoc-exam-prep/issues) or send a pull request.
+These are a learner's notes, so mistakes are possible. If you spot one, or something out of date, an [issue](https://github.com/decoded-cipher/asoc-exam-prep/issues) is welcome.
 
 ## Licence
 
-The notes, guide and podcast are shared under [CC BY-SA 4.0](LICENSE). You may share and adapt them, with credit, under the same licence.
+The notes, guide and podcast are under [CC BY-SA 4.0](LICENSE). You may share and adapt them, with credit, under the same licence.
 
 73!
