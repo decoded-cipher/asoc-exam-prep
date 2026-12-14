@@ -48,6 +48,15 @@ The manual follows the old 1978 licensing rules. The exam is now governed by the
 
 These are a learner's notes, so mistakes are possible. If you spot one, or something out of date, an [issue](https://github.com/decoded-cipher/asoc-exam-prep/issues) is welcome.
 
+## Building the site
+
+The site is built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and deployed by GitHub Actions on every push to `main`. To preview it locally:
+
+```sh
+pip install -r requirements.txt
+mkdocs serve
+```
+
 ## Licence
 
 The notes, guide and podcast are under [CC BY-SA 4.0](LICENSE). You may share and adapt them, with credit, under the same licence.
