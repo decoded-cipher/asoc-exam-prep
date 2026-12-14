@@ -250,3 +250,8 @@
   .md-nav--primary .md-nav__title { background: var(--gb-bg-sidebar); color: var(--gb-text); }
   .md-nav--primary .md-nav__title[for="__drawer"] { background: var(--gb-bg); }
 }
+
+/* Section rows hold a link and a toggle; keep them aligned with plain rows */
+.md-nav__link.md-nav__container { padding: 0; }
+.md-nav__container > .md-nav__link { margin-top: 0; }
+.md-nav__container > label.md-nav__link { background: none; }
