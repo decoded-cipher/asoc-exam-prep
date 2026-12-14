@@ -131,4 +131,9 @@ In ham radio you meet this constantly. A transmitter is designed for 50 Ω; an a
 7. What is special about an auto-transformer?
 8. Why do RF transformers often have air cores?
 
-**Answers**: 1. A steady current gives a steady field, and only a changing field induces voltage. 2. 23 V. 3. 0.5 A. 4. To cut eddy-current loss. 5. Hysteresis loss. 6. √(200/50) = √4 = 2:1. 7. It uses a single tapped winding for both primary and secondary. 8. Iron core losses become too large at radio frequencies.
+<details markdown>
+<summary>Answers</summary>
+
+1. A steady current gives a steady field, and only a changing field induces voltage. 2. 23 V. 3. 0.5 A. 4. To cut eddy-current loss. 5. Hysteresis loss. 6. √(200/50) = √4 = 2:1. 7. It uses a single tapped winding for both primary and secondary. 8. Iron core losses become too large at radio frequencies.
+
+</details>

@@ -125,4 +125,9 @@ A stable oscillator gives your transmitter a clean, steady note. A poor one caus
 7. What is the purpose of an RF choke in an oscillator circuit?
 8. Name two things that make an oscillator drift.
 
-**Answers**: 1. Positive feedback. 2. Feedback in phase (360° loop) and loop gain at least 1. 3. Energy is lost as heat in resistance and by radiation. 4. Hartley. 5. Some crystals produce a voltage when squeezed and flex when a voltage is applied. 6. Very stable, but fixed frequency (or low power only). 7. To pass DC from the supply while blocking RF from escaping into it. 8. Any two of temperature, supply voltage, load changes and vibration.
+<details markdown>
+<summary>Answers</summary>
+
+1. Positive feedback. 2. Feedback in phase (360° loop) and loop gain at least 1. 3. Energy is lost as heat in resistance and by radiation. 4. Hartley. 5. Some crystals produce a voltage when squeezed and flex when a voltage is applied. 6. Very stable, but fixed frequency (or low power only). 7. To pass DC from the supply while blocking RF from escaping into it. 8. Any two of temperature, supply voltage, load changes and vibration.
+
+</details>

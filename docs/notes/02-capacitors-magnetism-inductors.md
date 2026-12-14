@@ -172,4 +172,9 @@ Inductance (L) is measured in henries (H); radio coils are usually microhenries 
 7. Two coils are wound on the same iron core so all the flux links both. What is k?
 8. What are the four main types of permanent magnet material?
 
-**Answers**: 1. Capacitor. 2. 10 pF. 3. Electrolytic. 4. Weber; tesla. 5. It increases, because iron has much higher permeability than air. 6. An induced voltage always acts to oppose the change that produced it. 7. k = 1. 8. Neodymium-iron-boron, samarium-cobalt, Alnico, ceramic/ferrite.
+<details markdown>
+<summary>Answers</summary>
+
+1. Capacitor. 2. 10 pF. 3. Electrolytic. 4. Weber; tesla. 5. It increases, because iron has much higher permeability than air. 6. An induced voltage always acts to oppose the change that produced it. 7. k = 1. 8. Neodymium-iron-boron, samarium-cobalt, Alnico, ceramic/ferrite.
+
+</details>

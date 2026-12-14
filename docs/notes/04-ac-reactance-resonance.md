@@ -201,4 +201,9 @@ Example: a circuit tuned to 7 MHz with a Q of 100 has a bandwidth of 7,000,000 /
 7. What is the wavelength of a 21 MHz signal?
 8. A circuit has R = 6 Ω and X = 8 Ω. Find Z and the power factor.
 
-**Answers**: 1. 0.02 s (20 ms). 2. About 14.1 V. 3. Capacitor. 4. It halves. 5. Minimum. 6. Down. 7. About 14.3 m (the 15 m band). 8. Z = 10 Ω, power factor 0.6.
+<details markdown>
+<summary>Answers</summary>
+
+1. 0.02 s (20 ms). 2. About 14.1 V. 3. Capacitor. 4. It halves. 5. Minimum. 6. Down. 7. About 14.3 m (the 15 m band). 8. Z = 10 Ω, power factor 0.6.
+
+</details>

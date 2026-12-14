@@ -188,4 +188,9 @@ Watch the date change: early morning IST is still the previous day in UTC.
 7. It is 21:00 IST. What is the UTC time?
 8. Which organisation runs India's standard time station, and what is its callsign?
 
-**Answers**: 1. Type of modulation of the main carrier; nature of the modulating signal; type of information. 2. J3E: SSB suppressed carrier voice. F3E: FM voice. 3. 14,000–14,350 kHz. 4. 50 W. 5. 600 kHz. 6. Any four of: date and times (IST), callsign worked, frequency or band, mode and power, temporary location, summary. 7. 15:30 UTC. 8. National Physical Laboratory; ATA.
+<details markdown>
+<summary>Answers</summary>
+
+1. Type of modulation of the main carrier; nature of the modulating signal; type of information. 2. J3E: SSB suppressed carrier voice. F3E: FM voice. 3. 14,000–14,350 kHz. 4. 50 W. 5. 600 kHz. 6. Any four of: date and times (IST), callsign worked, frequency or band, mode and power, temporary location, summary. 7. 15:30 UTC. 8. National Physical Laboratory; ATA.
+
+</details>

@@ -213,4 +213,9 @@ A **QSL card** is a postcard-sized **written confirmation of a contact**. It sho
 7. Which abbreviations end a Morse message and a Morse contact?
 8. What is a QSL card?
 
-**Answers**: 1. Victor Uniform Bisso-two Kilo X-ray. 2. With ? it asks "Shall I send slower?"; without, it says "Send slower". 3. QRL? 4. An urgency signal. 5. 599. 6. At least every 10 minutes. 7. AR ends a message; VA ends the contact. 8. A written confirmation of a contact, exchanged between amateurs.
+<details markdown>
+<summary>Answers</summary>
+
+1. Victor Uniform Bisso-two Kilo X-ray. 2. With ? it asks "Shall I send slower?"; without, it says "Send slower". 3. QRL? 4. An urgency signal. 5. 599. 6. At least every 10 minutes. 7. AR ends a message; VA ends the contact. 8. A written confirmation of a contact, exchanged between amateurs.
+
+</details>

@@ -131,4 +131,9 @@ The symbol is an arrow pointing at a bar.
 7. What does PIV stand for and why does it matter?
 8. Which special diode is used to hold a voltage steady?
 
-**Answers**: 1. Heat gives more electrons enough energy to break free and carry current. 2. P-type. 3. Electrons. 4. Fixed (immobile) ions and no free carriers. 5. About 0.6–0.7 V. 6. The P side (anode). 7. Peak Inverse Voltage, the highest reverse voltage the diode survives; exceed it and the diode breaks down. 8. Zener diode.
+<details markdown>
+<summary>Answers</summary>
+
+1. Heat gives more electrons enough energy to break free and carry current. 2. P-type. 3. Electrons. 4. Fixed (immobile) ions and no free carriers. 5. About 0.6–0.7 V. 6. The P side (anode). 7. Peak Inverse Voltage, the highest reverse voltage the diode survives; exceed it and the diode breaks down. 8. Zener diode.
+
+</details>

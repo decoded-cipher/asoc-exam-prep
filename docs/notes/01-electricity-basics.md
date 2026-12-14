@@ -244,4 +244,9 @@ Series total = 3R. Parallel total = R/3, which is 9 times smaller. Since P = V²
 7. Two equal-length aluminium wires: one has four times the cross-section of the other, which measures 100 Ω. What is the thicker wire's resistance?
 8. True or false: a fuse is connected in parallel with the load.
 
-**Answers**: 1. Coulomb. 2. 12/3 = 4 Ω. 3. 8/4 = 2 Ω. 4. 1, 0, two zeros = 1000 Ω = 1 kΩ ±5%. 5. P = I²R = 0.25 × 100 = 25 W. 6. Each new resistor adds another path for current, like opening another lane. 7. 100/4 = 25 Ω. 8. False, always in series.
+<details markdown>
+<summary>Answers</summary>
+
+1. Coulomb. 2. 12/3 = 4 Ω. 3. 8/4 = 2 Ω. 4. 1, 0, two zeros = 1000 Ω = 1 kΩ ±5%. 5. P = I²R = 0.25 × 100 = 25 W. 6. Each new resistor adds another path for current, like opening another lane. 7. 100/4 = 25 Ω. 8. False, always in series.
+
+</details>

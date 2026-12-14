@@ -192,4 +192,9 @@ The exam itself is the only step that needs study; everything else is paperwork.
 7. What suffix shows mobile operation?
 8. List the four documents kept at an amateur station.
 
-**Answers**: 1. A service of self-training, intercommunication and technical investigation by authorised amateurs with a personal aim and no money involved. 2. The WPC Wing of the Department of Telecommunications. 3. 12 years. 4. Any four of news, music, advertising, business, political controversy, indecent language, communal topics, false calls. 5. When normal telecom has failed in a natural calamity, for messages from and to District Collectors or officials they authorise, informing the licensing authority. 6. Keep it secret: do not reveal, copy or use it. 7. /MO. 8. Original licence, logbook, copy of the Amateur Service Rules, equipment register.
+<details markdown>
+<summary>Answers</summary>
+
+1. A service of self-training, intercommunication and technical investigation by authorised amateurs with a personal aim and no money involved. 2. The WPC Wing of the Department of Telecommunications. 3. 12 years. 4. Any four of news, music, advertising, business, political controversy, indecent language, communal topics, false calls. 5. When normal telecom has failed in a natural calamity, for messages from and to District Collectors or officials they authorise, informing the licensing authority. 6. Keep it secret: do not reveal, copy or use it. 7. /MO. 8. Original licence, logbook, copy of the Amateur Service Rules, equipment register.
+
+</details>

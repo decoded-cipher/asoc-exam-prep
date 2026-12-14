@@ -142,4 +142,9 @@ Amateur satellites are called **OSCAR**: **O**rbiting **S**atellite **C**arrying
 7. What is Doppler shift and why does it matter for satellite operators?
 8. What does OSCAR stand for?
 
-**Answers**: 1. It orbits over the equator once every 24 hours, matching Earth's rotation. 2. About 90 minutes. 3. It sweeps equal areas in equal times, so it speeds up near Earth and slows down far away. 4. Apogee is the farthest point; perigee the nearest. 5. Low-noise amplifier, frequency changer (mixer and LO), high-power amplifier. 6. To keep working during eclipses. 7. A change in received frequency caused by the satellite's motion; operators must retune during a pass. 8. Orbiting Satellite Carrying Amateur Radio.
+<details markdown>
+<summary>Answers</summary>
+
+1. It orbits over the equator once every 24 hours, matching Earth's rotation. 2. About 90 minutes. 3. It sweeps equal areas in equal times, so it speeds up near Earth and slows down far away. 4. Apogee is the farthest point; perigee the nearest. 5. Low-noise amplifier, frequency changer (mixer and LO), high-power amplifier. 6. To keep working during eclipses. 7. A change in received frequency caused by the satellite's motion; operators must retune during a pass. 8. Orbiting Satellite Carrying Amateur Radio.
+
+</details>

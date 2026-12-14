@@ -129,4 +129,9 @@ In 1958, a group of hams set out to send pictures over HF. The answer was to sen
 7. Why can SSTV be sent on HF but fast-scan TV cannot?
 8. What part of a TV signal keeps the picture locked in place?
 
-**Answers**: 1. Noise tolerant / error correction; but can fail abruptly under heavy noise. 2. Sample, quantise, code. 3. F1B shifts the carrier directly (FSK); F2B uses audio tones into the transmitter (AFSK). 4. 2300 Hz. 5. FM resists the fading common on HF. 6. Drum speed, scanning density (feed rate), modulation characteristics. 7. SSTV needs only about 3 kHz; fast-scan needs several MHz. 8. The sync pulses.
+<details markdown>
+<summary>Answers</summary>
+
+1. Noise tolerant / error correction; but can fail abruptly under heavy noise. 2. Sample, quantise, code. 3. F1B shifts the carrier directly (FSK); F2B uses audio tones into the transmitter (AFSK). 4. 2300 Hz. 5. FM resists the fading common on HF. 6. Drum speed, scanning density (feed rate), modulation characteristics. 7. SSTV needs only about 3 kHz; fast-scan needs several MHz. 8. The sync pulses.
+
+</details>

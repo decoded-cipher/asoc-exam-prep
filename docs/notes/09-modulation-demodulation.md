@@ -144,4 +144,9 @@ The word **modem** is short for **mod**ulator-**dem**odulator, the same idea use
 7. Which detector is used for FM?
 8. What happens if an AM transmitter is over-modulated?
 
-**Answers**: 1. Practical antenna size, and so many stations can share the spectrum. 2. Amplitude changes; frequency stays constant. 3. 14,198 kHz and 14,202 kHz. 4. No power is wasted on the carrier or a duplicate sideband, and it uses half the bandwidth. 5. The information is in frequency, so a limiter can strip away amplitude noise. 6. CW (Morse). 7. Discriminator (or ratio detector). 8. Distortion and splatter onto neighbouring frequencies.
+<details markdown>
+<summary>Answers</summary>
+
+1. Practical antenna size, and so many stations can share the spectrum. 2. Amplitude changes; frequency stays constant. 3. 14,198 kHz and 14,202 kHz. 4. No power is wasted on the carrier or a duplicate sideband, and it uses half the bandwidth. 5. The information is in frequency, so a limiter can strip away amplitude noise. 6. CW (Morse). 7. Discriminator (or ratio detector). 8. Distortion and splatter onto neighbouring frequencies.
+
+</details>

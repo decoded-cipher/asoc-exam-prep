@@ -153,4 +153,9 @@ Why it matters for radio: sometimes a layer of warm air sits on top of cooler ai
 7. Should you use a higher or lower HF frequency at night?
 8. What is the troposphere, and what is its upper boundary called?
 
-**Answers**: 1. Ground wave. 2. VHF is line of sight, so range depends on the horizon, which depends on height. 3. D, E, F1, F2. 4. D layer. 5. D disappears; F1 and F2 merge into one F layer. 6. The area between where the ground wave fades out and the sky wave first returns, where no signal is heard. 7. Lower. 8. The lowest atmospheric layer, where weather happens; the tropopause.
+<details markdown>
+<summary>Answers</summary>
+
+1. Ground wave. 2. VHF is line of sight, so range depends on the horizon, which depends on height. 3. D, E, F1, F2. 4. D layer. 5. D disappears; F1 and F2 merge into one F layer. 6. The area between where the ground wave fades out and the sky wave first returns, where no signal is heard. 7. Lower. 8. The lowest atmospheric layer, where weather happens; the tropopause.
+
+</details>

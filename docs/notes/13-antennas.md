@@ -174,4 +174,9 @@ Your licence requires that aerials must not cross over or be able to fall onto p
 7. Which antenna gives circular polarisation?
 8. What does adding a loading coil to a short antenna do?
 
-**Answers**: 1. The same antenna works equally well for transmitting and receiving. 2. 143 ÷ 14.2 ≈ 10.1 m. 3. At the centre. 4. About 288–300 Ω. 5. The reflector, at the back. 6. The mismatch between line and antenna (how much power reflects); 1:1. 7. Helical. 8. Makes it electrically longer so it resonates at a lower frequency.
+<details markdown>
+<summary>Answers</summary>
+
+1. The same antenna works equally well for transmitting and receiving. 2. 143 ÷ 14.2 ≈ 10.1 m. 3. At the centre. 4. About 288–300 Ω. 5. The reflector, at the back. 6. The mismatch between line and antenna (how much power reflects); 1:1. 7. Helical. 8. Makes it electrically longer so it resonates at a lower frequency.
+
+</details>

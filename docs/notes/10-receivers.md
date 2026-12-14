@@ -152,4 +152,9 @@ All receivers generate some internal noise from the random movement of electrons
 7. Why would a ham turn on squelch?
 8. Which circuit lets you hear a CW signal?
 
-**Answers**: 1. Sensitivity: ability to receive weak signals. Selectivity: ability to reject signals on nearby frequencies. 2. Sum and difference frequencies; the difference (the IF) is kept. 3. 4055 kHz. 4. 4510 kHz. 5. A high first IF rejects images; a low second IF gives sharp selectivity. 6. Automatically lowers gain for strong signals and raises it for weak ones. 7. To silence hiss when nobody is transmitting. 8. The BFO.
+<details markdown>
+<summary>Answers</summary>
+
+1. Sensitivity: ability to receive weak signals. Selectivity: ability to reject signals on nearby frequencies. 2. Sum and difference frequencies; the difference (the IF) is kept. 3. 4055 kHz. 4. 4510 kHz. 5. A high first IF rejects images; a low second IF gives sharp selectivity. 6. Automatically lowers gain for strong signals and raises it for weak ones. 7. To silence hiss when nobody is transmitting. 8. The BFO.
+
+</details>

@@ -135,4 +135,9 @@ You must know you are inside an amateur band. The rules require a reliable frequ
 7. Name two ways to measure your transmitting frequency.
 8. Why is the Morse key's moving bar kept at earth potential?
 
-**Answers**: 1. Oscillator, buffer/driver, power amplifier, antenna. 2. Slight frequency change on keying; a buffer stage and a regulated supply. 3. Provides the audio power that varies the final amplifier's output with the voice. 4. The balanced modulator. 5. A non-linear amplifier distorts the voice and splatters. 6. 7.2 MHz. 7. Any two of: absorption wavemeter, crystal calibrator, heterodyne frequency meter, digital frequency counter. 8. For operator safety.
+<details markdown>
+<summary>Answers</summary>
+
+1. Oscillator, buffer/driver, power amplifier, antenna. 2. Slight frequency change on keying; a buffer stage and a regulated supply. 3. Provides the audio power that varies the final amplifier's output with the voice. 4. The balanced modulator. 5. A non-linear amplifier distorts the voice and splatters. 6. 7.2 MHz. 7. Any two of: absorption wavemeter, crystal calibrator, heterodyne frequency meter, digital frequency counter. 8. For operator safety.
+
+</details>

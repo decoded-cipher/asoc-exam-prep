@@ -176,4 +176,9 @@ Before transistors, amplifiers used vacuum tubes (valves). In a triode the signa
 7. Rank classes A, B and C from most to least efficient.
 8. Why must an SSB final amplifier be linear?
 
-**Answers**: 1. Emitter, base, collector. 2. Outwards. 3. Base-emitter. 4. 3 mA. 5. Common emitter. 6. Common collector; buffering and impedance matching (high input, low output impedance). 7. C, B, A. 8. Otherwise the voice signal is distorted and spreads into neighbouring frequencies.
+<details markdown>
+<summary>Answers</summary>
+
+1. Emitter, base, collector. 2. Outwards. 3. Base-emitter. 4. 3 mA. 5. Common emitter. 6. Common collector; buffering and impedance matching (high input, low output impedance). 7. C, B, A. 8. Otherwise the voice signal is distorted and spreads into neighbouring frequencies.
+
+</details>

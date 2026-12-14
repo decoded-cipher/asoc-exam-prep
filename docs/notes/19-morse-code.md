@@ -180,4 +180,9 @@ Most adults reach 8 wpm in 4–8 weeks of daily practice. Everyone hits a platea
 7. Why should you learn by sound rather than by counting?
 8. What tone frequency does the manual suggest for practice?
 
-**Answers**: 1. Three times as long. 2. Seven. 3. CODE. 4. ···− ··−. 5. More than five. 6. A continuous error-free minute anywhere in the passage passes the receiving test. 7. Counting is too slow; real speed comes from recognising each letter's rhythm instantly. 8. About 800–1000 Hz.
+<details markdown>
+<summary>Answers</summary>
+
+1. Three times as long. 2. Seven. 3. CODE. 4. ···− ··−. 5. More than five. 6. A continuous error-free minute anywhere in the passage passes the receiving test. 7. Counting is too slow; real speed comes from recognising each letter's rhythm instantly. 8. About 800–1000 Hz.
+
+</details>

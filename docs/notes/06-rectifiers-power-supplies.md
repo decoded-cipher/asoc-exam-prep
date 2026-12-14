@@ -125,4 +125,9 @@ $$
 7. A supply drops from 14 V off-load to 12 V on full load. What is its percent regulation?
 8. Which way round is a Zener diode connected in a regulator?
 
-**Answers**: 1. Transformer, rectifier, filter, regulator. 2. Its ripple is at 100 Hz with no gaps, so the capacitor has less time to discharge. 3. Two. 4. To discharge the filter capacitors safely, and act as a voltage divider. 5. The peak. 6. More efficient and lighter; can create radio noise. 7. 100 × 2/12 ≈ 16.7%. 8. Reverse biased, cathode to positive.
+<details markdown>
+<summary>Answers</summary>
+
+1. Transformer, rectifier, filter, regulator. 2. Its ripple is at 100 Hz with no gaps, so the capacitor has less time to discharge. 3. Two. 4. To discharge the filter capacitors safely, and act as a voltage divider. 5. The peak. 6. More efficient and lighter; can create radio noise. 7. 100 × 2/12 ≈ 16.7%. 8. Reverse biased, cathode to positive.
+
+</details>
