@@ -4,9 +4,9 @@ title: "2. Capacitors, magnetism and inductors"
 
 # Module 2: Capacitors, magnetism and inductors
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep02-capacitors-magnetism-inductors.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep02-capacitors-magnetism-inductors.mp3"></audio>
 
-Podcast: [listen to episode 2](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep02-capacitors-magnetism-inductors.mp3) · [read the script](../podcast/scripts/ep02-capacitors-magnetism-inductors.md)
+Podcast: [listen to episode 2](../podcast/audio/ep02-capacitors-magnetism-inductors.mp3) · [read the script](../podcast/scripts/ep02-capacitors-magnetism-inductors.md)
 
 Resistors only resist. Capacitors and inductors are more interesting: they **store energy**, one in an electric field and the other in a magnetic field. Every tuned circuit in a radio is built from these two parts. Manual pages 21–26.
 

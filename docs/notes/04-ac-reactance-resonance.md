@@ -4,9 +4,9 @@ title: "4. AC, reactance and resonance"
 
 # Module 4: AC, reactance and resonance
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep04-ac-reactance-resonance.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep04-ac-reactance-resonance.mp3"></audio>
 
-Podcast: [listen to episode 4](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep04-ac-reactance-resonance.mp3) · [read the script](../podcast/scripts/ep04-ac-reactance-resonance.md)
+Podcast: [listen to episode 4](../podcast/audio/ep04-ac-reactance-resonance.mp3) · [read the script](../podcast/scripts/ep04-ac-reactance-resonance.md)
 
 Radio is AC: currents that swing back and forth millions of times a second. This module explains how AC is measured, how capacitors and inductors behave with it, and **resonance**, the single most important idea in radio. Resonance is how your receiver picks one station out of all the signals hitting its antenna. Manual pages 31–33.
 

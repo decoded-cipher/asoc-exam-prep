@@ -4,9 +4,9 @@ title: "3. Transformers"
 
 # Module 3: Transformers
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep03-transformers.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep03-transformers.mp3"></audio>
 
-Podcast: [listen to episode 3](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep03-transformers.mp3) · [read the script](../podcast/scripts/ep03-transformers.md)
+Podcast: [listen to episode 3](../podcast/audio/ep03-transformers.mp3) · [read the script](../podcast/scripts/ep03-transformers.md)
 
 A transformer changes AC voltage up or down, with no moving parts, by using mutual inductance from Module 2. It also matches one circuit to another so power flows efficiently, which matters a lot between a transmitter and its antenna. Manual pages 27–30, plus General Grade extras on pages 94–96.
 

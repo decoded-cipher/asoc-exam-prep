@@ -4,9 +4,9 @@ title: "11. Transmitters"
 
 # Module 11: Transmitters
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep11-transmitters.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep11-transmitters.mp3"></audio>
 
-Podcast: [listen to episode 11](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep11-transmitters.mp3) · [read the script](../podcast/scripts/ep11-transmitters.md)
+Podcast: [listen to episode 11](../podcast/audio/ep11-transmitters.mp3) · [read the script](../podcast/scripts/ep11-transmitters.md)
 
 A transmitter is the receiver's mirror image: it generates a carrier, loads your message onto it, amplifies it, and sends it to the antenna, cleanly and on the right frequency. This module covers CW, AM and SSB transmitters, keeping signals clean, and measuring frequency. Manual pages 74–76, with the frequency-measurement syllabus item covered here too.
 

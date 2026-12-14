@@ -4,9 +4,9 @@ title: "15. Satellite communication"
 
 # Module 15: Satellite communication (General Grade)
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep15-satellites.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep15-satellites.mp3"></audio>
 
-Podcast: [listen to episode 15](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep15-satellites.mp3) · [read the script](../podcast/scripts/ep15-satellites.md)
+Podcast: [listen to episode 15](../podcast/audio/ep15-satellites.mp3) · [read the script](../podcast/scripts/ep15-satellites.md)
 
 A communication satellite is a radio repeater placed so high that it can see a huge part of the Earth at once. Hams have their own satellites, and with a handheld radio and a small hand-held antenna you can talk through one. Manual pages 107–114.
 

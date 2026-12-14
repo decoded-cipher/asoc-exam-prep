@@ -4,9 +4,9 @@ title: "12. Radio wave propagation"
 
 # Module 12: Radio wave propagation
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep12-propagation.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep12-propagation.mp3"></audio>
 
-Podcast: [listen to episode 12](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep12-propagation.mp3) · [read the script](../podcast/scripts/ep12-propagation.md)
+Podcast: [listen to episode 12](../podcast/audio/ep12-propagation.mp3) · [read the script](../podcast/scripts/ep12-propagation.md)
 
 Propagation is how a radio wave gets from your antenna to someone else's. It is why your 5 W handheld reaches a few kilometres while a 100 W HF station can talk to Brazil one evening and hear nothing the next morning. Manual pages 77–78, plus General Grade pages 103–104.
 

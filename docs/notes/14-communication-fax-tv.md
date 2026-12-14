@@ -4,9 +4,9 @@ title: "14. Communication principles, fax and TV"
 
 # Module 14: Communication principles, fax and TV (General Grade)
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep14-communication-fax-tv.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep14-communication-fax-tv.mp3"></audio>
 
-Podcast: [listen to episode 14](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep14-communication-fax-tv.mp3) · [read the script](../podcast/scripts/ep14-communication-fax-tv.md)
+Podcast: [listen to episode 14](../podcast/audio/ep14-communication-fax-tv.mp3) · [read the script](../podcast/scripts/ep14-communication-fax-tv.md)
 
 This General Grade module zooms out: the difference between analog and digital signals, how pulses can carry information, and how pictures (fax and television) travel by radio. Manual pages 90–93 and 103. Modulation and demodulation themselves are in Module 9.
 

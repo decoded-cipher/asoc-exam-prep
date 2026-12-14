@@ -4,9 +4,9 @@ title: "13. Antennas"
 
 # Module 13: Antennas
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep13-antennas.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep13-antennas.mp3"></audio>
 
-Podcast: [listen to episode 13](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep13-antennas.mp3) · [read the script](../podcast/scripts/ep13-antennas.md)
+Podcast: [listen to episode 13](../podcast/audio/ep13-antennas.mp3) · [read the script](../podcast/scripts/ep13-antennas.md)
 
 Ask any experienced ham where to spend money and they will say the antenna. A good antenna on a modest radio beats a great radio on a poor antenna. This module explains how antennas work, the main types, and the words used to describe them. Manual pages 79–84, plus General Grade pages 105–106. The manual calls them "aerials"; the two words mean the same thing.
 

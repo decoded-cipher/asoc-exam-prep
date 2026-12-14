@@ -4,9 +4,9 @@ title: "18. Bands, emissions, logbook and time"
 
 # Module 18: Bands, emissions, logbook and time (Section B)
 
-<audio controls preload="none" src="https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep18-bands-emissions-log-time.mp3"></audio>
+<audio controls preload="none" src="../../podcast/audio/ep18-bands-emissions-log-time.mp3"></audio>
 
-Podcast: [listen to episode 18](https://github.com/decoded-cipher/asoc-exam-prep/releases/download/podcast-v1/ep18-bands-emissions-log-time.mp3) · [read the script](../podcast/scripts/ep18-bands-emissions-log-time.md)
+Podcast: [listen to episode 18](../podcast/audio/ep18-bands-emissions-log-time.mp3) · [read the script](../podcast/scripts/ep18-bands-emissions-log-time.md)
 
 This module covers the facts and figures of Section B: which frequencies you may use, how modes are labelled (emission codes), the logbook and equipment register, repeaters, satellites, beacons, and converting between Indian time and UTC. Manual pages 126–131.
 
