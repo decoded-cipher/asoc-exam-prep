@@ -4,7 +4,7 @@ title: Podcast
 
 # Ham Radio Study Hour
 
-Audio versions of the study notes, one episode per module, that I made to revise while away from a desk. Two hosts talk it through: Asha explains, and Dev asks the questions a beginner would ask. Each episode runs 18 to 30 minutes.
+Audio versions of the study notes, one episode per module. I made these because I take things in better by listening than by reading. They may also help if you don't have time to sit down with the notes. Two hosts talk it through: Asha explains, and Dev asks the questions a beginner would ask. Each episode runs 18 to 30 minutes.
 
 Lines marked `[PAUSE n]` in the scripts are silent gaps of n seconds, so you can answer a question before the hosts do.
 

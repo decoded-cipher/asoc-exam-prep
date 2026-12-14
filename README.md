@@ -10,7 +10,7 @@ I don't have an electronics background, so the notes stick to plain language, ev
 
 - **[Study notes](docs/notes/index.md)**: 19 modules that follow the NIAR study manual chapter by chapter, with diagrams.
 - **[Exam study guide](docs/guide/exam-study-guide.md)**: the exam format, formulas to know, Q codes, bands, Morse tips, 25 practice questions with answers, and known mistakes in the manual.
-- **[Podcast](docs/podcast/index.md)**: *Ham Radio Study Hour*, 19 episodes (18 to 30 minutes each) that talk through each module, with full scripts. The audio is on the [podcast release](https://github.com/decoded-cipher/asoc-exam-prep/releases/tag/podcast-v1).
+- **[Podcast](docs/podcast/index.md)**: *Ham Radio Study Hour*, 19 episodes (18 to 30 minutes each), one per module, with full scripts. I take things in better by listening, and it may help if you don't have time to sit and read the notes. The audio is on the [podcast release](https://github.com/decoded-cipher/asoc-exam-prep/releases/tag/podcast-v1).
 
 ## Modules
 
