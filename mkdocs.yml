@@ -1,0 +1,116 @@
+site_name: ASOC Exam Prep
+site_description: My study notes for India's amateur radio licence exam (ASOC, General Grade).
+site_url: https://decoded-cipher.github.io/asoc-exam-prep/
+repo_url: https://github.com/decoded-cipher/asoc-exam-prep
+repo_name: decoded-cipher/asoc-exam-prep
+edit_uri: edit/main/docs/
+copyright: Notes under CC BY-SA 4.0
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: material/radio-tower
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+plugins:
+  - search
+  - callouts
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.betterem
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Study notes:
+      - notes/index.md
+      - "1. Electricity basics": notes/01-electricity-basics.md
+      - "2. Capacitors, magnetism and inductors": notes/02-capacitors-magnetism-inductors.md
+      - "3. Transformers": notes/03-transformers.md
+      - "4. AC, reactance and resonance": notes/04-ac-reactance-resonance.md
+      - "5. Semiconductors and diodes": notes/05-semiconductors-diodes.md
+      - "6. Rectifiers and power supplies": notes/06-rectifiers-power-supplies.md
+      - "7. Transistors and amplifiers": notes/07-transistors-amplifiers.md
+      - "8. Oscillators": notes/08-oscillators.md
+      - "9. Modulation and demodulation": notes/09-modulation-demodulation.md
+      - "10. Receivers": notes/10-receivers.md
+      - "11. Transmitters": notes/11-transmitters.md
+      - "12. Radio wave propagation": notes/12-propagation.md
+      - "13. Antennas": notes/13-antennas.md
+      - "14. Communication principles, fax and TV": notes/14-communication-fax-tv.md
+      - "15. Satellite communication": notes/15-satellites.md
+      - "16. Licensing rules": notes/16-licensing-rules.md
+      - "17. Operating procedure, Q codes and signals": notes/17-operating-q-codes-signals.md
+      - "18. Bands, emissions, logbook and time": notes/18-bands-emissions-log-time.md
+      - "19. Morse code": notes/19-morse-code.md
+  - Exam guide: guide/exam-study-guide.md
+  - Podcast:
+      - podcast/index.md
+      - "1: Electricity basics": podcast/scripts/ep01-electricity-basics.md
+      - "2: Capacitors, magnetism and inductors": podcast/scripts/ep02-capacitors-magnetism-inductors.md
+      - "3: Transformers": podcast/scripts/ep03-transformers.md
+      - "4: AC, reactance and resonance": podcast/scripts/ep04-ac-reactance-resonance.md
+      - "5: Semiconductors and diodes": podcast/scripts/ep05-semiconductors-diodes.md
+      - "6: Rectifiers and power supplies": podcast/scripts/ep06-rectifiers-power-supplies.md
+      - "7: Transistors and amplifiers": podcast/scripts/ep07-transistors-amplifiers.md
+      - "8: Oscillators": podcast/scripts/ep08-oscillators.md
+      - "9: Modulation and demodulation": podcast/scripts/ep09-modulation-demodulation.md
+      - "10: Receivers": podcast/scripts/ep10-receivers.md
+      - "11: Transmitters": podcast/scripts/ep11-transmitters.md
+      - "12: Propagation": podcast/scripts/ep12-propagation.md
+      - "13: Antennas": podcast/scripts/ep13-antennas.md
+      - "14: Communication, fax and TV": podcast/scripts/ep14-communication-fax-tv.md
+      - "15: Satellites and space communication": podcast/scripts/ep15-satellites.md
+      - "16: Licensing rules": podcast/scripts/ep16-licensing-rules.md
+      - "17: Operating, Q codes and signals": podcast/scripts/ep17-operating-q-codes-signals.md
+      - "18: Bands, emissions, log book and time": podcast/scripts/ep18-bands-emissions-log-time.md
+      - "19: Morse code": podcast/scripts/ep19-morse-code.md
