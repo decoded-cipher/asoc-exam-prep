@@ -1,0 +1,28 @@
+title: ASOC Exam Prep
+description: Study notes, an exam guide and a podcast for the Indian amateur radio licence exam (ASOC).
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+
+relative_links:
+  enabled: true
+  collections: false
+
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "View on GitHub": "https://github.com/decoded-cipher/asoc-exam-prep"
+
+footer_content: "Study material for the Indian ASOC exam. Licensed under CC BY-SA 4.0."
+
+kramdown:
+  math_engine: mathjax
+
+exclude:
+  - README.md
+  - LICENSE
