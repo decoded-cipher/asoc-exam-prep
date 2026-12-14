@@ -1,5 +1,4 @@
 .DS_Store
 Thumbs.db
 *.mp3
-_site/
-.jekyll-cache/
+site/
