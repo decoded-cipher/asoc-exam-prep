@@ -1,0 +1,17 @@
+/* Diagrams are drawn on white; keep them readable in dark mode. */
+[data-md-color-scheme="slate"] .md-typeset img {
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px;
+}
+
+.md-typeset img {
+  display: block;
+  margin: 0 auto;
+}
+
+/* Full-width audio players for episodes. */
+.md-typeset audio {
+  width: 100%;
+  margin: 0.5em 0;
+}
